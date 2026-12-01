@@ -5,11 +5,11 @@ Tags: whatsapp, whatsapp business, whatsapp chat, woocommerce whatsapp, click to
 Requires at least: 4.7
 Requires PHP: 5.6
 Tested up to: 7.1
-Stable tag: 8.7.2
+Stable tag: 8.7.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 WC requires at least: 4.0
-WC tested up to: 11.1
+WC tested up to: 11.3.1
 
 WhatsApp Chat🔥 allows you to enhance customer engagement! Integrate "WhatsApp" or "WhatsApp Business" with a single click.
 
@@ -206,6 +206,14 @@ Don't use: +001-(555)1234567
 * Brazilian Portuguese (thanks to [Dionizio Bach](@djio))
 
 == Changelog ==
+
+= 8.7.4 =
+* Quick.bot connection: confirm the site before Quick.bot sends the account token, which now goes only to this site
+* Quick.bot connection: connect through the Quick.bot window only; sign-in, sign-up and password recovery happen on Quick.bot, never in wp-admin
+* Quick.bot connection: the Bots tab loads the workspaces and the bots once each, and closing the Quick.bot window no longer logs browser errors
+
+= 8.7.3 =
+* WooCommerce 11.3.1 compatibility
 
 = 8.7.2 =
 * Update: the support chat in the plugin dashboard now connects to the new QuadLayers support assistant
