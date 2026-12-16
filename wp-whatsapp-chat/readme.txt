@@ -5,7 +5,7 @@ Tags: whatsapp, whatsapp business, whatsapp chat, woocommerce whatsapp, click to
 Requires at least: 4.7
 Requires PHP: 5.6
 Tested up to: 7.1
-Stable tag: 8.7.4
+Stable tag: 8.7.5
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 WC requires at least: 4.0
@@ -206,6 +206,12 @@ Don't use: +001-(555)1234567
 * Brazilian Portuguese (thanks to [Dionizio Bach](@djio))
 
 == Changelog ==
+
+= 8.7.5 =
+* Fix: Show published QuickBot bots as published, and let them be selected in contacts again
+* Fix: Open the QuickBot channels page from the "Deploy on WhatsApp" links
+* Fix: Keep the QuickBot account connected when the bot editor fails to read the session
+* Fix: Create bots from the QuickBot templates again
 
 = 8.7.4 =
 * Quick.bot connection: confirm the site before Quick.bot sends the account token, which now goes only to this site

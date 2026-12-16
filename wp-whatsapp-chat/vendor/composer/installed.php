@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'quadlayers/wp-whatsapp-chat',
-        'pretty_version' => 'v8.7.4',
-        'version' => '8.7.4.0',
-        'reference' => 'c989fd5a887b405ead3f933031f2e5e9db4f3d7a',
+        'pretty_version' => 'v8.7.5',
+        'version' => '8.7.5.0',
+        'reference' => '49aad3c1f909aee95c104f719099406f4d9c61b5',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -141,9 +141,9 @@
             'dev_requirement' => false,
         ),
         'quadlayers/wp-whatsapp-chat' => array(
-            'pretty_version' => 'v8.7.4',
-            'version' => '8.7.4.0',
-            'reference' => 'c989fd5a887b405ead3f933031f2e5e9db4f3d7a',
+            'pretty_version' => 'v8.7.5',
+            'version' => '8.7.5.0',
+            'reference' => '49aad3c1f909aee95c104f719099406f4d9c61b5',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
