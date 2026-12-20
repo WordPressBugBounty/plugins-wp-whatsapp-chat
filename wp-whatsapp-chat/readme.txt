@@ -4,12 +4,12 @@ Donate link: https://quadlayers.com/products/whatsapp-chat/
 Tags: whatsapp, whatsapp business, whatsapp chat, woocommerce whatsapp, click to chat
 Requires at least: 4.7
 Requires PHP: 5.6
-Tested up to: 7.1
-Stable tag: 8.7.5
+Tested up to: 7.2
+Stable tag: 8.7.6
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 WC requires at least: 4.0
-WC tested up to: 11.3.1
+WC tested up to: 11.4.1
 
 WhatsApp Chat🔥 allows you to enhance customer engagement! Integrate "WhatsApp" or "WhatsApp Business" with a single click.
 
@@ -206,6 +206,10 @@ Don't use: +001-(555)1234567
 * Brazilian Portuguese (thanks to [Dionizio Bach](@djio))
 
 == Changelog ==
+
+= 8.7.6 =
+* WooCommerce 11.4.1 compatibility
+* WordPress 7.2 compatibility
 
 = 8.7.5 =
 * Fix: Show published QuickBot bots as published, and let them be selected in contacts again
